@@ -62,7 +62,7 @@ export function LoginPage() {
             <ArrowLeft className="w-4 h-4" />
           </Button>
           <CardTitle className="text-3xl text-center bg-gradient-to-r from-pink-500 to-purple-500 bg-clip-text text-transparent">
-            欢迎回来
+            hello欢迎回来
           </CardTitle>
           <CardDescription className="text-center">
             登录后即可继续游戏
